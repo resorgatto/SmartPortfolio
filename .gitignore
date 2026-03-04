@@ -1,0 +1,24 @@
+# ===== Build artifacts =====
+bin/
+obj/
+out/
+
+# ===== IDE =====
+.vs/
+.vscode/
+*.user
+*.suo
+
+# ===== Environment =====
+.env
+appsettings.Development.json
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+
+# ===== Docker =====
+mysql_data/
+
+# ===== Planejamento (docs do desafio) =====
+planejamento/
